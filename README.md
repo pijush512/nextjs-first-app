@@ -20,6 +20,19 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+
+# My Next.js App
+
+## Description
+A simple Next.js app with public and protected pages using NextAuth.js for authentication. Responsive UI built with TailwindCSS and DaisyUI.
+
+## Setup & Installation
+1. Clone the repo:  
+   ```bash
+   git clone <repo-url>
+
+
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
